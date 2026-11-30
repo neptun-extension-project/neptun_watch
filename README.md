@@ -33,7 +33,7 @@ Itt egy naponta frissülő listát találsz, ami az új Neptun szerverek verzió
 | https://neptun.lfze.hu/hallgato/                | 2026.3.4  | 2026-11-23T16:16:43 | Liszt Ferenc Zeneművészeti Egyetem             |
 | https://neptun.or-zse.hu/hallgato/              | 2026.2.20 | 2026-11-04T12:50:15 | Országos Rabbiképző - Zsidó Egyetem            |
 | https://neptun.szte.hu/hallgato/                | 2026.2.20 | 2026-11-04T12:50:15 | Szegedi Tudományegyetem                        |
-| https://neptun.tf.hu/hallgato/                  | 2026.2.20 | 2026-11-04T12:50:15 | Magyar Testnevelési és Sporttudományi Egyetem  |
+| https://neptun.tf.hu/hallgato/                  | 2026.3.4  | 2026-11-23T16:16:43 | Magyar Testnevelési és Sporttudományi Egyetem  |
 | https://neptun.uni-milton.hu/hallgato/          | 2026.2.20 | 2026-11-04T12:50:15 | Milton Friedman Egyetem                        |
 | https://neptun.uni-obuda.hu/ujhallgato/         | 2026.2.20 | 2026-11-04T12:50:15 | Óbudai Egyetem                                 |
 | https://neptun.unithe.hu/hallgato/              | 2026.3.4  | 2026-11-23T16:16:43 | Tokaj-Hegyalja Egyetem                         |
