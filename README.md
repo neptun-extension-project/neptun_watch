@@ -28,7 +28,7 @@ Itt egy naponta frissülő listát találsz, ami az új Neptun szerverek verzió
 | https://neptun.bme.hu/hallgatoi/                | 2026.2.20 | 2026-11-04T12:50:15 | Budapesti Műszaki és Gazdaságtudományi Egyetem |
 | https://neptun.edutus.hu/hallgato_ng/           | N/A       | N/A                 | N/A                                            |
 | https://neptun.ejf.hu/hallgato_ng/              | 2026.2.21 | 2026-11-27T11:02:48 | Eötvös József Főiskola                         |
-| https://neptun.gde.hu/hallgato/                 | 2026.3.4  | 2026-11-23T16:16:43 | Gábor Dénes Egyetem                            |
+| https://neptun.gde.hu/hallgato/                 | 2026.3.5  | 2026-12-02T12:49:09 | Gábor Dénes Egyetem                            |
 | https://neptun.kodolanyi.hu/hallgato_NG/        | 2026.2.21 | 2026-11-27T11:02:48 | Kodolányi János Egyetem                        |
 | https://neptun.lfze.hu/hallgato/                | 2026.3.5  | 2026-12-02T12:49:09 | Liszt Ferenc Zeneművészeti Egyetem             |
 | https://neptun.or-zse.hu/hallgato/              | 2026.2.21 | 2026-11-27T11:02:48 | Országos Rabbiképző - Zsidó Egyetem            |
@@ -48,4 +48,4 @@ Itt egy naponta frissülő listát találsz, ami az új Neptun szerverek verzió
 | https://neptunweb.uni-nke.hu/hallgato_ng/       | 2026.2.21 | 2026-11-27T11:02:48 | Nemzeti Közszolgálati Egyetem                  |
 | https://neptunweb1.metropolitan.hu/hallgato/    | 2026.2.20 | 2026-11-04T12:50:15 | Budapesti Metropolitan Egyetem                 |
 | https://neptunweb2.metropolitan.hu/hallgato/    | 2026.2.20 | 2026-11-04T12:50:15 | Budapesti Metropolitan Egyetem                 |
-| https://www-h-ng.neptun.unideb.hu/hallgato_ng/  | 2026.2.20 | 2026-11-04T12:50:15 | Debreceni Egyetem                              |
+| https://www-h-ng.neptun.unideb.hu/hallgato_ng/  | 2026.2.21 | 2026-11-27T11:02:48 | Debreceni Egyetem                              |
