@@ -11,17 +11,17 @@ Itt egy naponta frissülő listát találsz, ami az új Neptun szerverek verzió
 | https://hallgato5.neptun.elte.hu/               | 2026.3.5  | 2026-12-02T12:49:09 | Eötvös Loránd Tudományegyetem                  |
 | https://host.sdakft.hu/bjhfhw/                  | 2026.3.5  | 2026-12-02T12:49:09 | Brenner János Hittudományi Főiskola            |
 | https://host.sdakft.hu/drhehw/                  | 2026.3.5  | 2026-12-02T12:49:09 | Debreceni Református Hittudományi Egyetem      |
-| https://host.sdakft.hu/gfehw/                   | 2026.2.21 | 2026-11-27T11:02:48 | Gál Ferenc Egyetem                             |
+| https://host.sdakft.hu/gfehw/                   | 2026.2.22 | 2026-12-07T07:42:51 | Gál Ferenc Egyetem                             |
 | https://host.sdakft.hu/momehw/                  | 2026.3.5  | 2026-12-02T12:49:09 | Moholy-Nagy Művészeti Egyetem                  |
 | https://host.sdakft.hu/mtfhw/                   | 2026.3.5  | 2026-12-02T12:49:09 | Magyar Táncművészeti Egyetem                   |
 | https://host.sdakft.hu/szfehw/                  | 2026.2.21 | 2026-11-27T11:02:48 | Színház- és Filmművészeti Egyetem              |
 | https://host.sdakft.hu/tkbfhw/                  | 2026.3.5  | 2026-12-02T12:49:09 | A Tan Kapuja Buddhista Főiskola                |
 | https://nappw.dfad.duf.hu/hallgato_ng/          | 2026.2.21 | 2026-11-27T11:02:48 | Dunaújvárosi Egyetem                           |
 | https://neptun-hweb.sze.hu/hallgato_ng/         | 2026.2.13 | 2026-09-07T16:46:30 | Széchenyi István Egyetem                       |
-| https://neptun-web1.tr.pte.hu/hallgato/         | 2026.2.21 | 2026-11-27T11:02:48 | Pécsi Tudományegyetem                          |
-| https://neptun-web2.tr.pte.hu/hallgato/         | 2026.2.21 | 2026-11-27T11:02:48 | Pécsi Tudományegyetem                          |
-| https://neptun-web3.tr.pte.hu/hallgato/         | 2026.2.21 | 2026-11-27T11:02:48 | Pécsi Tudományegyetem                          |
-| https://neptun-web4.tr.pte.hu/hallgato/         | 2026.2.21 | 2026-11-27T11:02:48 | Pécsi Tudományegyetem                          |
+| https://neptun-web1.tr.pte.hu/hallgato/         | 2026.2.22 | 2026-12-07T07:42:51 | Pécsi Tudományegyetem                          |
+| https://neptun-web2.tr.pte.hu/hallgato/         | 2026.2.22 | 2026-12-07T07:42:51 | Pécsi Tudományegyetem                          |
+| https://neptun-web3.tr.pte.hu/hallgato/         | 2026.2.22 | 2026-12-07T07:42:51 | Pécsi Tudományegyetem                          |
+| https://neptun-web4.tr.pte.hu/hallgato/         | 2026.2.22 | 2026-12-07T07:42:51 | Pécsi Tudományegyetem                          |
 | https://neptun-ws01.uni-pannon.hu/hallgato/     | 2026.3.5  | 2026-12-02T12:49:09 | Pannon Egyetem                                 |
 | https://neptun-ws02.uni-pannon.hu/hallgato/     | 2026.3.5  | 2026-12-02T12:49:09 | Pannon Egyetem                                 |
 | https://neptun-ws03.uni-pannon.hu/hallgato/     | 2026.3.5  | 2026-12-02T12:49:09 | Pannon Egyetem                                 |
@@ -29,7 +29,7 @@ Itt egy naponta frissülő listát találsz, ami az új Neptun szerverek verzió
 | https://neptun.edutus.hu/hallgato_ng/           | N/A       | N/A                 | N/A                                            |
 | https://neptun.ejf.hu/hallgato_ng/              | 2026.2.21 | 2026-11-27T11:02:48 | Eötvös József Főiskola                         |
 | https://neptun.gde.hu/hallgato/                 | 2026.3.5  | 2026-12-02T12:49:09 | Gábor Dénes Egyetem                            |
-| https://neptun.kodolanyi.hu/hallgato_NG/        | 2026.2.21 | 2026-11-27T11:02:48 | Kodolányi János Egyetem                        |
+| https://neptun.kodolanyi.hu/hallgato_NG/        | 2026.2.22 | 2026-12-07T07:42:51 | Kodolányi János Egyetem                        |
 | https://neptun.lfze.hu/hallgato/                | 2026.3.5  | 2026-12-02T12:49:09 | Liszt Ferenc Zeneművészeti Egyetem             |
 | https://neptun.or-zse.hu/hallgato/              | 2026.2.21 | 2026-11-27T11:02:48 | Országos Rabbiképző - Zsidó Egyetem            |
 | https://neptun.szte.hu/hallgato/                | 2026.2.20 | 2026-11-04T12:50:15 | Szegedi Tudományegyetem                        |
@@ -45,7 +45,7 @@ Itt egy naponta frissülő listát találsz, ami az új Neptun szerverek verzió
 | https://neptun3r.web.uni-corvinus.hu/Hallgatoi/ | 2026.2.20 | 2026-11-04T12:50:15 | Budapesti Corvinus Egyetem                     |
 | https://neptunh.uni-eszterhazy.hu/Hallgato/     | 2026.2.20 | 2026-11-04T12:50:15 | Eszterházy Károly Katolikus Egyetem            |
 | https://neptunweb.nye.hu/hallgato/              | 2026.2.20 | 2026-11-04T12:50:15 | Nyíregyházi Egyetem                            |
-| https://neptunweb.uni-nke.hu/hallgato_ng/       | 2026.2.21 | 2026-11-27T11:02:48 | Nemzeti Közszolgálati Egyetem                  |
+| https://neptunweb.uni-nke.hu/hallgato_ng/       | 2026.2.22 | 2026-12-07T07:42:51 | Nemzeti Közszolgálati Egyetem                  |
 | https://neptunweb1.metropolitan.hu/hallgato/    | 2026.2.20 | 2026-11-04T12:50:15 | Budapesti Metropolitan Egyetem                 |
 | https://neptunweb2.metropolitan.hu/hallgato/    | 2026.2.20 | 2026-11-04T12:50:15 | Budapesti Metropolitan Egyetem                 |
-| https://www-h-ng.neptun.unideb.hu/hallgato_ng/  | 2026.2.21 | 2026-11-27T11:02:48 | Debreceni Egyetem                              |
+| https://www-h-ng.neptun.unideb.hu/hallgato_ng/  | 2026.2.22 | 2026-12-07T07:42:51 | Debreceni Egyetem                              |
