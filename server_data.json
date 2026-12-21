@@ -72,7 +72,7 @@
     "Sz\u00e9chenyi Istv\u00e1n Egyetem": [
         {
             "url": "https://neptun-hweb.sze.hu/hallgato_ng/",
-            "server_name": "SZE_W1_HW_NG"
+            "server_name": "SZE_W4_HW_NG"
         }
     ],
     "P\u00e9csi Tudom\u00e1nyegyetem": [
@@ -91,6 +91,12 @@
         {
             "url": "https://neptun-web4.tr.pte.hu/hallgato/",
             "server_name": "PTE_HW_NG4"
+        }
+    ],
+    "Budapesti M\u0171szaki \u00e9s Gazdas\u00e1gtudom\u00e1nyi Egyetem": [
+        {
+            "url": "https://neptun.bme.hu/hallgatoi/",
+            "server_name": "BME_HPA_12"
         }
     ],
     "E\u00f6tv\u00f6s J\u00f3zsef F\u0151iskola": [
@@ -144,7 +150,7 @@
     "\u00d3budai Egyetem": [
         {
             "url": "https://neptun.uni-obuda.hu/ujhallgato/",
-            "server_name": "Hallgato_WEB_118"
+            "server_name": "Hallgato_WEB_115"
         }
     ],
     "Tokaj-Hegyalja Egyetem": [
@@ -178,7 +184,7 @@
     "Budapesti Corvinus Egyetem": [
         {
             "url": "https://neptun3r.web.uni-corvinus.hu/Hallgatoi/",
-            "server_name": "BCE_HA5"
+            "server_name": "BCE_HA6"
         }
     ],
     "Eszterh\u00e1zy K\u00e1roly Katolikus Egyetem": [
