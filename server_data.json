@@ -72,7 +72,7 @@
     "Sz\u00e9chenyi Istv\u00e1n Egyetem": [
         {
             "url": "https://neptun-hweb.sze.hu/hallgato_ng/",
-            "server_name": "SZE_W5_HW_NG"
+            "server_name": "SZE_W2_HW_NG"
         }
     ],
     "P\u00e9csi Tudom\u00e1nyegyetem": [
@@ -96,7 +96,7 @@
     "Budapesti M\u0171szaki \u00e9s Gazdas\u00e1gtudom\u00e1nyi Egyetem": [
         {
             "url": "https://neptun.bme.hu/hallgatoi/",
-            "server_name": "BME_HPA_12"
+            "server_name": "BME_HPA_16"
         }
     ],
     "E\u00f6tv\u00f6s J\u00f3zsef F\u0151iskola": [
@@ -150,7 +150,7 @@
     "\u00d3budai Egyetem": [
         {
             "url": "https://neptun.uni-obuda.hu/ujhallgato/",
-            "server_name": "Hallgato_WEB_12"
+            "server_name": "Hallgato_WEB_13"
         }
     ],
     "Tokaj-Hegyalja Egyetem": [
@@ -171,20 +171,10 @@
             "server_name": "V\u00c9F_HW_NG"
         }
     ],
-    "P\u00e1zm\u00e1ny P\u00e9ter Katolikus Egyetem": [
-        {
-            "url": "https://neptun2.ppke.hu/hallgato_uj/",
-            "server_name": "PPKEHWEBUJ1"
-        },
-        {
-            "url": "https://neptun3.ppke.hu/hallgato_uj/",
-            "server_name": "PPKEHWEBUJ5"
-        }
-    ],
     "Budapesti Corvinus Egyetem": [
         {
             "url": "https://neptun3r.web.uni-corvinus.hu/Hallgatoi/",
-            "server_name": "BCE_HA2"
+            "server_name": "BCE_HA5"
         }
     ],
     "Eszterh\u00e1zy K\u00e1roly Katolikus Egyetem": [
@@ -197,12 +187,6 @@
         {
             "url": "https://neptunweb.nye.hu/hallgato/",
             "server_name": "NYE_HW_NG_56"
-        }
-    ],
-    "Nemzeti K\u00f6zszolg\u00e1lati Egyetem": [
-        {
-            "url": "https://neptunweb.uni-nke.hu/hallgato_ng/",
-            "server_name": "NKE_WEB2_HWNG"
         }
     ],
     "Budapesti Metropolitan Egyetem": [
@@ -218,7 +202,7 @@
     "Debreceni Egyetem": [
         {
             "url": "https://www-h-ng.neptun.unideb.hu/hallgato_ng/",
-            "server_name": "DE_HWEB_21"
+            "server_name": "DE_HWEB_24"
         }
     ]
 }
