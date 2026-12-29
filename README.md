@@ -4,11 +4,11 @@ Itt egy naponta frissülő listát találsz, ami az új Neptun szerverek verzió
 
 | URL                                             | Version   | Generation Date     | Organization Name                              |
 |:----------------------------------------------|:--------|:------------------|:---------------------------------------------|
-| https://hallgato1.neptun.elte.hu/               | 2026.3.8  | 2026-12-17T11:21:28 | Eötvös Loránd Tudományegyetem                  |
-| https://hallgato2.neptun.elte.hu/               | 2026.3.8  | 2026-12-17T11:21:28 | Eötvös Loránd Tudományegyetem                  |
-| https://hallgato3.neptun.elte.hu/               | 2026.3.8  | 2026-12-17T11:21:28 | Eötvös Loránd Tudományegyetem                  |
-| https://hallgato4.neptun.elte.hu/               | 2026.3.8  | 2026-12-17T11:21:28 | Eötvös Loránd Tudományegyetem                  |
-| https://hallgato5.neptun.elte.hu/               | 2026.3.8  | 2026-12-17T11:21:28 | Eötvös Loránd Tudományegyetem                  |
+| https://hallgato1.neptun.elte.hu/               | N/A       | N/A                 | N/A                                            |
+| https://hallgato2.neptun.elte.hu/               | N/A       | N/A                 | N/A                                            |
+| https://hallgato3.neptun.elte.hu/               | N/A       | N/A                 | N/A                                            |
+| https://hallgato4.neptun.elte.hu/               | N/A       | N/A                 | N/A                                            |
+| https://hallgato5.neptun.elte.hu/               | N/A       | N/A                 | N/A                                            |
 | https://host.sdakft.hu/bjhfhw/                  | 2026.3.8  | 2026-12-17T11:21:28 | Brenner János Hittudományi Főiskola            |
 | https://host.sdakft.hu/drhehw/                  | 2026.3.8  | 2026-12-17T11:21:28 | Debreceni Református Hittudományi Egyetem      |
 | https://host.sdakft.hu/gfehw/                   | 2026.2.23 | 2026-12-14T14:50:29 | Gál Ferenc Egyetem                             |
