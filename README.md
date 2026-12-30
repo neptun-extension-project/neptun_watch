@@ -4,11 +4,11 @@ Itt egy naponta frissülő listát találsz, ami az új Neptun szerverek verzió
 
 | URL                                             | Version   | Generation Date     | Organization Name                              |
 |:----------------------------------------------|:--------|:------------------|:---------------------------------------------|
-| https://hallgato1.neptun.elte.hu/               | N/A       | N/A                 | N/A                                            |
-| https://hallgato2.neptun.elte.hu/               | N/A       | N/A                 | N/A                                            |
-| https://hallgato3.neptun.elte.hu/               | N/A       | N/A                 | N/A                                            |
-| https://hallgato4.neptun.elte.hu/               | N/A       | N/A                 | N/A                                            |
-| https://hallgato5.neptun.elte.hu/               | N/A       | N/A                 | N/A                                            |
+| https://hallgato1.neptun.elte.hu/               | 2026.3.8  | 2026-12-17T11:21:28 | Eötvös Loránd Tudományegyetem                  |
+| https://hallgato2.neptun.elte.hu/               | 2026.3.8  | 2026-12-17T11:21:28 | Eötvös Loránd Tudományegyetem                  |
+| https://hallgato3.neptun.elte.hu/               | 2026.3.8  | 2026-12-17T11:21:28 | Eötvös Loránd Tudományegyetem                  |
+| https://hallgato4.neptun.elte.hu/               | 2026.3.8  | 2026-12-17T11:21:28 | Eötvös Loránd Tudományegyetem                  |
+| https://hallgato5.neptun.elte.hu/               | 2026.3.8  | 2026-12-17T11:21:28 | Eötvös Loránd Tudományegyetem                  |
 | https://host.sdakft.hu/bjhfhw/                  | 2026.3.8  | 2026-12-17T11:21:28 | Brenner János Hittudományi Főiskola            |
 | https://host.sdakft.hu/drhehw/                  | 2026.3.8  | 2026-12-17T11:21:28 | Debreceni Református Hittudományi Egyetem      |
 | https://host.sdakft.hu/gfehw/                   | 2026.2.23 | 2026-12-14T14:50:29 | Gál Ferenc Egyetem                             |
@@ -30,7 +30,7 @@ Itt egy naponta frissülő listát találsz, ami az új Neptun szerverek verzió
 | https://neptun.ejf.hu/hallgato_ng/              | 2026.2.21 | 2026-11-27T11:02:48 | Eötvös József Főiskola                         |
 | https://neptun.gde.hu/hallgato/                 | 2026.3.8  | 2026-12-17T11:21:28 | Gábor Dénes Egyetem                            |
 | https://neptun.kodolanyi.hu/hallgato_NG/        | 2026.2.23 | 2026-12-14T14:50:29 | Kodolányi János Egyetem                        |
-| https://neptun.lfze.hu/hallgato/                | 2026.3.8  | 2026-12-17T11:21:28 | Liszt Ferenc Zeneművészeti Egyetem             |
+| https://neptun.lfze.hu/hallgato/                | N/A       | N/A                 | N/A                                            |
 | https://neptun.or-zse.hu/hallgato/              | 2026.2.23 | 2026-12-14T14:50:29 | Országos Rabbiképző - Zsidó Egyetem            |
 | https://neptun.szte.hu/hallgato/                | 2026.3.7  | 2026-12-14T12:33:24 | Szegedi Tudományegyetem                        |
 | https://neptun.tf.hu/hallgato/                  | 2026.3.8  | 2026-12-17T11:21:28 | Magyar Testnevelési és Sporttudományi Egyetem  |
